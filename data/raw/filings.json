@@ -343,5 +343,20 @@
     "report_category": "half",
     "report_category_name": "반기보고서",
     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002250"
+  },
+  {
+    "corp_code": "00854997",
+    "corp_name": "에스디바이오센서",
+    "stock_code": "137310",
+    "corp_cls": "Y",
+    "report_nm": "분기보고서 (2026.09)",
+    "rcept_no": "20261113000959",
+    "flr_nm": "에스디바이오센서",
+    "rcept_dt": "20261113",
+    "rm": "",
+    "business_year": 2026,
+    "report_category": "quarter3",
+    "report_category_name": "3분기보고서",
+    "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000959"
   }
 ]
